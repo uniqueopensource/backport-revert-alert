@@ -1,10 +1,37 @@
-![Backport Revert Alert — copper and blue railway tracks branching across a navy background](./assets/banner.svg)
+<div align="center">
 
-[![Tests](https://github.com/KPhanindraReddy/backport-revert-alert/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/KPhanindraReddy/backport-revert-alert/actions/workflows/test.yml) [![Release](https://img.shields.io/github/v/release/KPhanindraReddy/backport-revert-alert)](https://github.com/KPhanindraReddy/backport-revert-alert/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
+<h1>Backport Revert Alert</h1>
 
-When a pull request rolls back a fix, see which release branches already received it and which backports are still waiting to merge. The Action writes a linked table to the GitHub Actions job summary. It needs only pull request read access. No checkout, external service, or package installation is required.
+**Know which backports to undo when a fix is rolled back.**
+
+A read-only GitHub Action.
 
 [Install from GitHub Marketplace](https://github.com/marketplace/actions/backport-revert-alert) · [See a real workflow run](https://github.com/KPhanindraReddy/backport-revert-alert/actions/runs/45624196069)
+
+[![Tests](https://github.com/KPhanindraReddy/backport-revert-alert/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/KPhanindraReddy/backport-revert-alert/actions/workflows/test.yml)
+[![Release](https://img.shields.io/github/v/release/KPhanindraReddy/backport-revert-alert)](https://github.com/KPhanindraReddy/backport-revert-alert/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/backport-revert-alert?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/backport-revert-alert/stargazers)
+
+</div>
+
+Run one of these in your repository. It saves the workflow, ready for you to edit.
+
+**Windows (PowerShell)**
+
+```powershell
+New-Item -ItemType Directory -Force .github/workflows | Out-Null; irm https://raw.githubusercontent.com/uniqueopensource/backport-revert-alert/main/docs/workflow.yml -OutFile .github/workflows/backport-revert.yml
+```
+
+**macOS and Linux (Terminal)**
+
+```sh
+curl -fsSL --create-dirs -o .github/workflows/backport-revert.yml https://raw.githubusercontent.com/uniqueopensource/backport-revert-alert/main/docs/workflow.yml
+```
+
+![Backport Revert Alert — copper and blue railway tracks branching across a navy background](./assets/banner.svg)
+
+When a pull request rolls back a fix, see which release branches already received it and which backports are still waiting to merge. The Action writes a linked table to the GitHub Actions job summary. It needs only pull request read access. No checkout, external service, or package installation is required.
 
 **Developer** · Kphanindra reddy
 
