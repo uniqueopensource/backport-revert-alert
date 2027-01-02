@@ -11,7 +11,6 @@ A read-only GitHub Action.
 [![Tests](https://github.com/KPhanindraReddy/backport-revert-alert/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/KPhanindraReddy/backport-revert-alert/actions/workflows/test.yml)
 [![Release](https://img.shields.io/github/v/release/KPhanindraReddy/backport-revert-alert)](https://github.com/KPhanindraReddy/backport-revert-alert/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/backport-revert-alert?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/backport-revert-alert/stargazers)
 
 </div>
 
